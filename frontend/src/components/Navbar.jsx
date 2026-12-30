@@ -10,7 +10,7 @@ function Navbar() {
         <Link to="/about">About</Link>
         <Link to="/login">Login</Link>
       </div>
-      <span className="text-2xl">👤</span>
+      <span className="ml-auto text-2xl">👤</span>
     </nav>
   )
 }
