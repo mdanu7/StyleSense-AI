@@ -1,9 +1,7 @@
+import Navbar from './components/Navbar'
+
 function App() {
-  return (
-    <h1 className="text-3xl font-bold text-purple-600 text-center mt-10">
-      StyleSense AI
-    </h1>
-  )
+  return <Navbar />
 }
 
 export default App
