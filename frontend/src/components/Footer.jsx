@@ -11,7 +11,7 @@ function Footer() {
         <a href="#">🐦</a>
         <a href="#">💼</a>
       </div>
-      <p className="mt-3">© 2026 StyleSense AI</p>
+      <p className="mt-3">© 2027 StyleSense AI</p>
     </footer>
   )
 }
